@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Araştırma · SokratikYZ Akademik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.mock{border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--bg);animation:pop .4s both}
+.mock .bar{background:var(--ink);color:var(--bg);font:700 .86rem var(--disp);padding:7px 14px;display:flex;justify-content:space-between;gap:10px}
+.mock .body{padding:14px;display:grid;gap:8px;font-size:.98rem}
+.mock .meta{font-size:.86rem;color:var(--mute)}
+.mock .msg{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.mock .msg small{display:block;font-weight:700;font-size:.76rem;color:var(--mute)}
+.mock .msg.me{background:var(--seasoft);border-color:var(--sea);margin-left:10%}
+.mock .msg.ai{margin-right:10%}
+.mock pre{margin:0;background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:12px;font:.9rem/1.55 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
+mark{background:none;color:inherit;border-radius:4px;transition:background .3s;padding:0 2px}
+mark.hl{background:var(--q);color:#101B33}
+.qa{display:grid;gap:10px;min-height:11.5em;align-content:start}
+.qa .bub{animation:pop .35s both}
+.show{justify-self:start;border:2px dashed var(--sea);background:none;color:var(--sea);border-radius:99px;padding:6px 16px;font-weight:700;cursor:pointer}
+.rule{display:grid;gap:8px}
+.rule label{font-weight:700}
+.rule input{border:2px solid var(--sea);background:var(--seasoft);border-radius:12px;padding:10px 12px;width:100%}
+.rule textarea{width:100%;min-height:150px;border:2px solid var(--q);background:var(--qsoft);border-radius:12px;padding:12px;font-size:.92rem;line-height:1.5;resize:vertical}
+.rule .cp{justify-self:start;border:0;background:var(--ink);color:var(--bg);border-radius:99px;padding:7px 18px;font-weight:700;cursor:pointer}
+.rule .model{background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 14px;font-weight:600;animation:pop .35s both}
+.rule .model small{display:block;opacity:.7;font-weight:700}
+.direct{background:var(--misssoft);border:2px solid var(--miss);border-radius:18px;padding:22px;display:grid;gap:12px}
+.direct h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.direct ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-weight:600;max-width:75ch}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:12px}
+#card{width:100%;min-height:230px;border:2px solid var(--q);background:var(--qsoft);border-radius:14px;padding:14px;font-size:.95rem;line-height:1.55;resize:vertical}
+.said{font-size:.9rem;color:var(--sea);font-weight:700}
+@media (max-width:700px){.rule .cp{width:100%;padding:12px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">SokratikYZ Akademik<b>?</b></a>
+  <nav class="site" aria-label="Sayfalar"><a href="index.html">Ana sayfa</a><a href="lisans.html">Lisans</a><a href="arastirma.html" class="cur">Araştırma</a></nav>
+  <nav id="sceneNav" aria-label="Sahneler"></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="mark" aria-hidden="true">?</div>
+  <div class="in">
+    <p class="kicker">Lisansüstü öğrenciler ve araştırmacılar için</p>
+    <h1>Makale hazır. <em>Peki savunabilir misin?</em></h1>
+    <p class="lede">Yapay zekâ literatürü özetler, kodu yazar, metni parlatır. Hakemin, jürinin ve seni okuyan meslektaşının karşısında ise sen durursun. Altı sahnede yapay zekâyı senin yerine yazan bir araçtan, seni göndermeden önce sorgulayan bir araştırma ortağına çeviriyoruz.</p>
+    <div class="who"><span>6 sahne, yaklaşık 35 dakika</span><span>Her sahnenin sonunda kopyalanabilir bir istem</span></div>
+  </div>
+</div></section>
+
+<section class="ch" style="padding:28px 0"><div class="wrap" style="grid-template-columns:minmax(0,1fr);gap:14px">
+  <p style="max-width:75ch">Sahnelerdeki her soru, Sokratik sorgulamanın beş hamlesinden biriyle etiketli. Hamleleri baştan görmek istersen <a href="https://drblockfounder.github.io/SokratikYZ/">Soru Soran Makine</a>'nin ilk dersine bakabilirsin.</p>
+  <div class="moves">
+    <div><i>1</i><b>Netleştir</b>Tam olarak neyi kastediyorum?</div>
+    <div><i>2</i><b>Varsayımı sorgula</b>Neyi doğru kabul ettim?</div>
+    <div><i>3</i><b>Kanıt iste</b>Bunu nereden biliyorum?</div>
+    <div><i>4</i><b>Başka açıdan bak</b>Karşı çıkan ne derdi?</div>
+    <div><i>5</i><b>Sonucu sına</b>Doğruysa başka ne olmalı?</div>
+  </div>
+</div></section>
+
+<main id="scenes"></main>
+
+<section class="ch"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
+  <div class="direct">
+    <h2>Bunlar tartışmaya açık değil</h2>
+    <p>Araştırmada yapay zekâ kullanımı için yayın etiği kuruluşlarının ve yükseköğretim kurumlarının yönergeleri aynı noktalarda birleşiyor:</p>
+    <ol>
+      <li>Yapay zekâ yazar olamaz. Yazarlar, yapay zekânın ürettiği kısımlar dahil çalışmanın tamamından sorumludur.</li>
+      <li>Yapay zekâyı hangi aşamada, nasıl ve hangi araçla kullandığını açıkça beyan et.</li>
+      <li>Uydurma kaynak, veri ya da sonuç, araç üretmiş olsa bile senin etik ihlalindir. Her kaynağı ve her sayıyı kendin doğrula.</li>
+      <li>Hakemlik yaptığın makaleyi ya da proje önerisini, başkasının yayımlanmamış çalışmasını, kişisel ve hassas veriyi izin ve kural olmadan yapay zekâ araçlarına yükleme.</li>
+      <li>Kurumunun, fon sağlayıcının ve hedef derginin güncel yönergesini oku. Türkiye'de başlangıç noktası YÖK'ün 2024 tarihli üretken yapay zekâ etik rehberidir; uluslararası yayınlar için COPE'un yazarlık ve yapay zekâ araçları hakkındaki görüş bildirisine bak. Bu sayfa onların yerine geçmez.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="ch" id="kart"><div class="wrap">
+  <div class="txt">
+    <div class="no">✓</div>
+    <h2>Yapay zekâyla nasıl araştırma yapacaksın?</h2>
+    <p>Sahnelerin sonunda yazdığın ilkeler burada toplanıyor. Bu senin araştırma sözleşmen. Danışmanınla paylaşırsan ortak bir çalışma düzeniniz olur.</p>
+    <p class="side">Yazdıkların yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez.</p>
+  </div>
+  <div class="card">
+    <textarea id="card" readonly aria-label="Çalışma ilkelerim"></textarea>
+    <div class="ctl"><button class="next" id="copyCard">İlkelerimi kopyala</button><span class="said" id="said" role="status"></span></div>
+  </div>
+</div></section>
+
+<footer class="end"><div class="wrap">
+  <p><a href="index.html">SokratikYZ Akademik ana sayfası</a> · <a href="https://drblockfounder.github.io/SokratikYZ/">Ortaokul ve lise için: Soru Soran Makine</a></p>
+  <p class="by">Hazırlayan: Doç. Dr. Enis Karaarslan · <a href="https://www.linkedin.com/company/105439828/">MSKÜ DTCS Lab</a>. Sahnelerdeki taslaklar, makaleler ve sonuçlar öğretim amaçlı uydurulmuştur.</p>
+</div></footer>
+
+<link rel="stylesheet" href="mobile.css">
+<script>
+/* =====================================================================
+   SAHNELER. Yeni sahne eklemek için bu diziye bir nesne eklemek yeterlidir.
+   id     : kısa, Türkçe karaktersiz ad
+   nav    : üst menüdeki kısa ad
+   h, p   : başlık (soru cümlesi) ve giriş paragrafı
+   mock   : sorgulanan ekran; vurgular <mark data-k="anahtar">…</mark>
+   steps  : [hamle, soru, örnek cevap, [vurgulanacak anahtarlar]]
+   prompt : sahnenin sonunda verilen kopyalanabilir Sokratik istem
+   rule   : örnek çalışma ilkesi
+   ===================================================================== */
+const SCENES=[
+{id:'soru',nav:'Soru',h:'Bu bir konu mu, yoksa bir araştırma sorusu mu?',
+ p:'Çoğu tez bir konuyla başlar ve aylarca konu olarak kalır. Yapay zekâ sana on tane soru önerebilir; ama hangisinin senin sorun olduğuna ve cevaplanabilir olup olmadığına o karar veremez.',
+ mock:`<div class="bar"><span>Tez önerisi · taslak</span><span>Sürüm 1</span></div><div class="body"><div class="msg"><small>Konu</small>Yapay zekâ ajanlarının güvenliği</div><div class="msg"><small>Araştırma sorusu</small><mark data-k="rq">Yapay zekâ ajanları nasıl daha güvenli hâle getirilir?</mark></div><div class="msg"><small>Özgünlük</small><mark data-k="gap">Bu konu literatürde yeterince çalışılmamıştır.</mark></div></div>`,
+ steps:[
+  ['Netleştir','Bu sorunun cevabı neye benzerdi: bir sayı mı, bir karşılaştırma mı, bir evet ya da hayır mı?','Hiçbiri. Hangi ajan, hangi tehdit, neye göre "daha güvenli" belli değil. Bu hâliyle bir konu başlığı.',['rq']],
+  ['Sonucu sına','Çalışma bittiğinde hangi sonuç seni haksız çıkarırdı?','Söyleyemiyorum. Yanlışlanamayan bir soruyla yola çıkmışım; ne bulursam bulayım "katkı" diyebilirim.',['rq']],
+  ['Kanıt iste','"Yeterince çalışılmamıştır" cümlesini neye dayanarak yazdın?','Bir izlenime. Sistematik bir tarama yapmadım. Boşluk iddia etmeden önce bakmam gerek.',['gap']],
+  ['Başka açıdan bak','Bir yılın ve tek bir laboratuvarın var. Sorunun hangi parçası bu sürede cevaplanabilir?','Tek bir saldırı türü ve tek bir ortam. Örneğin: araç çağıran ajanlarda dolaylı istem enjeksiyonunun başarı oranı, belirli bir savunmayla ne kadar düşüyor?',[]]],
+ prompt:'Araştırma sorumu daraltmak istiyorum. Bana soru önerme ve taslağımı yeniden yazma. Aşağıdaki taslağı oku ve şunları her seferinde bir tane olmak üzere sor: Cevabı neye benzer? Hangi sonuç beni haksız çıkarır? Mevcut çalışmalardan farkı ne, bunu nereden biliyorum? Elimdeki süre, veri ve donanımla yapılabilir mi? Cevaplarım bulanıksa üstele.\n\nTaslak sorum: [yaz]',
+ rule:'Araştırma sorum ölçülebilir ve yanlışlanabilir hâle gelmeden veri toplamaya başlamam.'},
+
+{id:'literatur',nav:'Literatür',h:'Özetini okuduğun makaleyi okumuş sayılır mısın?',
+ p:'Yapay zekâ yirmi makaleyi iki dakikada özetler. İlgili çalışmalar bölümü hızla dolar; ama jüri ya da hakem o makalelerden birini sorduğunda cevabı özet veremez.',
+ mock:`<div class="bar"><span>Yapay zekâ literatür özeti</span><span>20 makale</span></div><div class="body"><div class="msg ai"><small>Makale A (2023)</small>Önerilen yöntem tespit doğruluğunu <mark data-k="num">%12 artırmaktadır</mark>.</div><div class="msg ai"><small>Makale B (2024)</small><mark data-k="sup">A'nın bulgularını desteklemektedir.</mark></div><div class="msg me"><small>Sen</small>Güzel. İlgili çalışmalar bölümüne aynen ekliyorum.</div></div>`,
+ steps:[
+  ['Kanıt iste','Bu %12 hangi veri kümesinde, hangi temel yönteme göre?','Özette yok. Makaleyi açınca tek ve küçük bir veri kümesinde, zayıf bir temel yönteme karşı ölçüldüğünü gördüm.',['num']],
+  ['Netleştir','"Destekler" ne demek? B makalesi A\'yı tekrarlamış mı, yalnızca atıf mı yapmış?','Yalnızca giriş bölümünde atıf yapmış. Bağımsız bir doğrulama değil.',['sup']],
+  ['Başka açıdan bak','Bu sonucu tekrarlayamayan ya da karşı çıkan bir çalışma var mı? Aradın mı?','Aramadım. Özet, sorduğum yöndeki çalışmaları getirdi; karşı kanıtı ben istemeliydim.',[]],
+  ['Sonucu sına','Jüri üyesi "A makalesinin sınırlılıkları neydi?" diye sorsa ne dersin?','Cevap veremem. Okumadığım bir çalışmaya dayanarak boşluk iddia edemem.',[]]],
+ prompt:'Aşağıya kendim okuduğum bir makalenin bölümünü yapıştıracağım. Onu özetleme. Beni sorgula: İddia tam olarak ne? Hangi veriyle, hangi karşılaştırmayla destekleniyor? Yazarların kabul ettiği ve etmediği sınırlılıklar neler? Bu makale benim araştırma soruma ne söylüyor, ne söylemiyor? Cevabım metinle çelişirse hangi bölüme dönmem gerektiğini söyle.\n\nMakale bölümü: [yapıştır]',
+ rule:'İlgili çalışmalar bölümüne yalnızca kendim okuduğum ve sınırlılıklarını söyleyebildiğim makaleleri yazarım.'},
+
+{id:'yontem',nav:'Yöntem',h:'Sonucunun başka bir açıklaması olabilir mi?',
+ p:'İyi çıkan bir sonuca en az şüpheyle bakan kişi, onu elde edendir. Yapay zekâdan sonucu yorumlamasını istersen çoğu zaman seni tebrik eder. Ondan şüphe etmesini istemelisin.',
+ mock:`<div class="bar"><span>Sonuçlar · Tablo 3</span><span>taslak</span></div><div class="body"><div class="msg">Önerilen yöntem: %94,2 doğruluk<br>Temel yöntem: %91,8 doğruluk</div><div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><span class="msg"><mark data-k="seed">Tek çalıştırma, tek rastgele tohum</mark></span><span class="msg"><mark data-k="leak">Hiperparametreler test kümesinde ayarlandı</mark></span><span class="msg"><mark data-k="base">Temel yöntem: varsayılan ayarlar</mark></span></div></div>`,
+ steps:[
+  ['Kanıt iste','2,4 puanlık fark, çalıştırmalar arasındaki doğal değişkenlikten büyük mü?','Bilmiyorum; tek tohumla tek kez çalıştırdım. Birkaç tohumla tekrarlayıp ortalama ve aralık vermem gerek.',['seed']],
+  ['Varsayımı sorgula','Hiperparametreleri hangi veri üzerinde ayarladın?','Test kümesi üzerinde. Bu, sonucu olduğundan iyimser gösterir. Ayrı bir doğrulama kümesi kullanmalıydım.',['leak']],
+  ['Başka açıdan bak','Temel yönteme de kendi yöntemine verdiğin kadar ayar emeği verdin mi?','Hayır, varsayılan ayarlarla çalıştırdım. Karşılaştırma adil değil; fark yöntemden değil, emekten geliyor olabilir.',['base']],
+  ['Sonucu sına','Yöntemin gerçekten işe yarıyorsa hangi ek deney bunu gösterir, hangisi çürütür?','Bileşen çıkarma deneyi ve farklı bir veri kümesi. Fark orada kaybolursa iddiamı daraltmam gerekir.',[]]],
+ prompt:'Deney tasarımımı ve sonuçlarımı aşağıda anlatıyorum. Sonuçları yorumlama ve beni övme. Geçerlik tehditlerini sorgula, her seferinde tek soru sor: Karşılaştırma adil mi? Veri sızıntısı olabilir mi? Fark, çalıştırmalar arası değişkenlikten büyük mü? Sonucun yöntemim dışında bir açıklaması olabilir mi? Hangi deney iddiamı çürütürdü?\n\nTasarım ve sonuçlar: [yaz]',
+ rule:'Sonucumu raporlamadan önce, onu çürütebilecek deneyi kendim yaparım.'},
+
+{id:'hakem',nav:'Hakem',h:'En zor hakem ne sorardı?',
+ p:'Makaleyi göndermeden önce yapay zekâya "daha akıcı yap" demek yaygın bir alışkanlık. Metin parlar, iddia aynı kalır. Daha değerli kullanım, hakemin soracağı soruları göndermeden önce duymaktır.',
+ mock:`<div class="bar"><span>Makale · gönderime hazır</span><span>Katkılar</span></div><div class="body"><div class="msg">1. <mark data-k="c1">Bu alanda ilk kez</mark> önerilen bir yöntem</div><div class="msg">2. <mark data-k="c2">Kapsamlı deneysel değerlendirme</mark></div><div class="msg">3. <mark data-k="c3">Açık kaynak kod ve veri</mark></div><div class="msg me"><small>Yazmak üzere olduğun istem</small><mark data-k="ask">"Makalemi daha akıcı hâle getir ve katkıları güçlendir."</mark></div></div>`,
+ steps:[
+  ['Netleştir','Katkını abartısız tek cümleyle söyle: kim, neyi, artık ne kadar daha iyi yapabiliyor?','Yazınca gördüm: "kapsamlı değerlendirme" dediğim şey iki veri kümesi. Katkım, cümlelerimin ima ettiğinden dar.',['c2']],
+  ['Başka açıdan bak','Bu makaleyi reddetmek isteyen bir hakem ilk hangi ifadeye itiraz ederdi?','"İlk kez" ifadesine. Benzer iki çalışma var ve onlardan farkımı açık yazmamışım.',['c1']],
+  ['Kanıt iste','Her katkı maddesi için makalede hangi tablo, şekil ya da bağlantı kanıt oluşturuyor?','Üçüncü madde için kanıt yok; depo henüz açık değil. Ya açmalıyım ya da maddeyi çıkarmalıyım.',['c3']],
+  ['Varsayımı sorgula','"Güçlendir" istemi makaleyi mi güçlendirir, yoksa dilini mi?','Yalnızca dilini. İddia aynı kalır ama daha emin görünür. Bu hakemi değil, beni kandırır.',['ask']]],
+ prompt:'Aşağıda kendi makale taslağımın özeti ve katkılar bölümü var. Metni düzeltme ve yeniden yazma. Alanı bilen, titiz ve şüpheci bir hakem gibi davran: en ciddi üç itirazını soru olarak sor, her birinde cevabımı bekle ve cevabım yetersizse üstele. Sonunda hangi itirazlara makalede hâlâ cevap bulunmadığını listele.\n\nTaslağım: [yapıştır]',
+ rule:'Göndermeden önce en sert hakemin sorularını kendime sorarım ve cevapsız kalanları makalede gideririm.'},
+
+{id:'savunma',nav:'Savunma',h:'Tezindeki her kararı sen mi verdin?',
+ p:'Yapay zekâ analiz betiğini yazabilir, şekli üretebilir. Savunmada soruyu yanıtlayacak olan ise sensin. Anlamadığın bir adım, tezinde savunamayacağın bir karardır.',
+ mock:`<div class="bar"><span>Tez · Bölüm 4.2</span><span>Savunmaya 2 hafta</span></div><div class="body"><div class="msg"><mark data-k="code">analiz.py · 340 satır · yapay zekâ ile üretildi</mark></div><div class="msg"><mark data-k="thr">Aykırı değer eşiği: 3 standart sapma</mark></div><div class="msg"><mark data-k="fig">Şekil 4.3: betiğin çıktısı, "sonuçlar beklentiyle uyumlu"</mark></div></div>`,
+ steps:[
+  ['Netleştir','Bu betik ham veriyi hangi adımlarla şekle dönüştürüyor? Kâğıda çizebilir misin?','İlk iki adımı çizebildim. Aykırı değerlerin nerede, nasıl elendiğini bilmediğimi fark ettim.',['code']],
+  ['Kanıt iste','Betiğin doğru çalıştığını nereden biliyorsun?','Çıktı makul göründüğü için. Sonucunu bildiğim küçük bir veriyle elle hesaplayıp karşılaştırmadım.',['fig']],
+  ['Sonucu sına','Jüri "eşiği neden 3 standart sapma seçtiniz, 2 olsaydı sonuç değişir miydi?" derse?','Ben seçmedim, betik öyle geldi. Tezimdeki bir kararı savunamıyorum ve duyarlılığını hiç denemedim.',['thr']],
+  ['Varsayımı sorgula','Bu betikte bir hata çıkarsa sorumluluk kimde?','Bende. Tezin üzerinde benim adım var. Anlamadığım kodu sonuç olarak sunamam.',['code']]],
+ prompt:'Tez savunmama hazırlanıyorum. Aşağıda tezimin özeti ve yöntem bölümü var. Jüri üyesi gibi davran: her seferinde tek soru sor, verdiğim her kararın (yöntem, parametre, veri seçimi) gerekçesini iste ve "neden böyle, neden öteki değil?" diye üstele. Cevabımı düzeltme ve benim yerime cevap verme. Sonunda zayıf kaldığım konuları listele.\n\nTez özeti ve yöntem: [yapıştır]',
+ rule:'Tezimdeki her kararı ve her analiz adımını gerekçesiyle anlatabilirim. Anlatamadığımı tezime koymam.'},
+
+{id:'beyan',nav:'Yazarlık',h:'Yapay zekânın payını nereye yazacaksın?',
+ p:'Dil düzeltmeden kod üretmeye kadar pek çok aşamada yapay zekâ kullanmış olabilirsin. Bunu saklamak da, sorumluluğu araca yüklemek de mümkün değil. Bir de sana emanet edilen metinler var.',
+ mock:`<div class="bar"><span>Gönderim formu</span><span>Adım 3 / 5</span></div><div class="body"><div class="msg"><small>Yazarlar</small><mark data-k="auth">A. Araştırmacı, B. Danışman</mark></div><div class="msg"><small>Üretken yapay zekâ kullanım beyanı</small><mark data-k="decl">(boş bırakıldı)</mark></div><div class="msg me"><small>Aynı gün gelen hakemlik daveti için yazmak üzere olduğun istem</small><mark data-k="rev">"Ekteki makale için hakem raporu yaz."</mark></div></div>`,
+ steps:[
+  ['Netleştir','Bu çalışmada yapay zekâyı tam olarak hangi aşamalarda, ne için kullandın?','Dil düzeltme, kod iskeleti ve hakem provası için. Liste yapınca düşündüğümden fazla çıktı; kayıt tutmam gerekirdi.',['decl']],
+  ['Varsayımı sorgula','Yapay zekâ yazar olabilir mi? Yazarlık neyi gerektirir?','Olamaz. Yazar, çalışmanın sorumluluğunu üstlenir ve hesap verir. Araç bunu yapamaz; ürettiği her şeyin sorumlusu benim.',['auth']],
+  ['Kanıt iste','Hedef derginin ve kurumunun yapay zekâ kullanımıyla ilgili güncel kuralı ne diyor? Okudun mu?','Okumadım. Dergiden dergiye değişiyor. Yazar rehberine ve üniversitemin yönergesine bakmam gerek.',['decl']],
+  ['Sonucu sına','Hakemlik için gelen, yayımlanmamış bir makaleyi yapay zekâ aracına yüklersen ne olur?','Yazarların bana emanet ettiği gizli çalışmayı izinsiz olarak üçüncü bir tarafa vermiş olurum. Çıkan rapor da benim değerlendirmem olmaz.',['rev']]],
+ prompt:'Bir makalede ya da tezde yapay zekâdan nasıl yararlandığımı dürüstçe beyan etmek istiyorum. Benim yerime beyan yazma. Şu soruları tek tek sor ve cevaplarımdan kısa bir beyan çıkarmama yardım et: Hangi aracı ve sürümü kullandım? Hangi aşamalarda (fikir, literatür, kod, analiz, yazım, dil)? Çıktıyı nasıl doğruladım? Hangi kısımlar tümüyle bana ait? Sonunda, hedef derginin kuralını kendim kontrol etmem gerektiğini hatırlat.',
+ rule:'Yapay zekâyı nerede kullandığımı kaydeder ve beyan ederim. Sorumluluğu araca devretmem, bana emanet edilen metni araca yüklemem.'}
+];
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let mine={};try{mine=JSON.parse(localStorage.getItem('sya-arastirma')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('sya-arastirma',JSON.stringify(mine))}catch(e){}};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pos={};
+async function copy(el,out,ok){try{await navigator.clipboard.writeText(el.value);out.textContent=ok}catch(e){el.focus();el.select();out.textContent='Metin seçildi. Ctrl+C ya da uzun basıp Kopyala ile kopyala.'}}
+
+$('#sceneNav').innerHTML=SCENES.map((s,i)=>`<a href="#${s.id}">${i+1} ${s.nav}</a>`).join('')+'<a href="#kart">İlkelerim</a>';
+$('#scenes').innerHTML=SCENES.map((s,i)=>`<section class="ch" id="${s.id}"><div class="wrap">
+  <div class="txt"><div class="no">${i+1}</div><h2>${s.h}</h2><p>${s.p}</p><p class="side">Sağdaki ekranı incele, sonra soruları sırayla yanıtla. Her soruda önce kendi cevabını düşün. Son adımda bu durum için hazır bir istem var.</p></div>
+  <div class="stage" data-i="${i}" tabindex="0" aria-label="Sahne ${i+1}: ${s.nav}">
+    <div class="mock">${s.mock}</div><div class="qa"></div>
+    <div class="ctl"><button class="prev">Geri</button><button class="next">İleri</button><span class="count"></span><span class="dots">${'<i></i>'.repeat(s.steps.length+1)}</span></div>
+  </div></div></section>`).join('');
+
+function draw(el,n){
+  const i=+el.dataset.i,s=SCENES[i],N=s.steps.length+1;n=Math.max(1,Math.min(N,n));pos[i]=n;
+  const qa=$('.qa',el),st=s.steps[n-1];
+  $$('mark',el).forEach(m=>m.classList.toggle('hl',!!st&&st[3].includes(m.dataset.k)));
+  if(st){qa.innerHTML=`<div class="bub q"><small>Soru ${n} · ${st[0]}</small>${st[1]}</div><button class="show">Düşündüm, örnek cevabı göster</button>`;
+    $('.show',qa).onclick=e=>{e.target.outerHTML=`<div class="bub me"><small>Örnek cevap</small>${st[2]}</div>`};}
+  else{qa.innerHTML=`<div class="rule"><label for="p-${s.id}">Bu durum için Sokratik istem:</label><textarea id="p-${s.id}" readonly>${esc(s.prompt)}</textarea><button class="cp">İstemi kopyala</button><span class="said" role="status"></span>
+      <label for="r-${s.id}">Bu sahneden çıkardığın çalışma ilkesini kendi cümlenle yaz:</label><input id="r-${s.id}" value="${esc(mine[s.id]||'')}" placeholder="Bundan sonra…"><button class="show">Yazdım, örnek ilkeyi göster</button></div>`;
+    $('.cp',qa).onclick=()=>copy($('textarea',qa),$('.said',qa),'Kopyalandı. Köşeli parantezli yerleri kendi bilginle değiştir.');
+    $('input',qa).oninput=e=>{mine[s.id]=e.target.value;save();card()};
+    $('.show',qa).onclick=e=>{e.target.outerHTML=`<div class="model"><small>Örnek ilke</small>${s.rule}</div>`};}
+  $$('.dots i',el).forEach((d,k)=>d.classList.toggle('on',k===n-1));
+  $('.prev',el).disabled=n===1;$('.next',el).textContent=n===N?'Baştan':n===N-1?'İstemi gör':'İleri';
+  $('.count',el).textContent=`${n} / ${N}`;
+}
+$$('.stage[data-i]').forEach(el=>{
+  const N=SCENES[+el.dataset.i].steps.length+1;
+  $('.prev',el).onclick=()=>draw(el,pos[el.dataset.i]-1);
+  $('.next',el).onclick=()=>{const n=pos[el.dataset.i];draw(el,n===N?1:n+1)};
+  el.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;const n=pos[el.dataset.i];if(e.key==='ArrowRight'){draw(el,n+1);e.preventDefault()}if(e.key==='ArrowLeft'){draw(el,n-1);e.preventDefault()}});
+  draw(el,1);
+});
+function card(){$('#card').value='YAPAY ZEKÂYLA ARAŞTIRMA İLKELERİM\n\n'+SCENES.map((s,i)=>`${i+1}. ${s.nav}: ${(mine[s.id]||'').trim()||'(henüz yazmadım)'}`).join('\n')+'\n\nKurumumun, fon sağlayıcının ve hedef derginin kuralları her zaman önce gelir.'}
+card();
+$('#copyCard').onclick=()=>copy($('#card'),$('#said'),'Kopyalandı.');
+$$('#sceneNav a').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})});
+</script>
+</body>
+</html>
