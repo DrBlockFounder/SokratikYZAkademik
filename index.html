@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SokratikYZ Akademik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.pages{grid-template-columns:minmax(0,1fr)}}
+.pg{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start;text-decoration:none;color:var(--ink)}
+a.pg{border:2px solid var(--ink)}
+a.pg:hover{background:var(--qsoft)}
+.pg small{font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--sea)}
+.pg h3{font-size:1.5rem}
+.pg ul{margin:0;padding-left:1.2em;color:var(--mute);font-size:.97rem;display:grid;gap:3px}
+.pg .go{font-weight:700;background:var(--ink);color:var(--bg);border-radius:99px;padding:8px 18px;justify-self:start}
+.pg .wait{font-weight:700;color:var(--mute);border:1px dashed var(--line);border-radius:99px;padding:6px 14px;justify-self:start;font-size:.9rem}
+.pg.off{opacity:.85}
+.sec{padding:36px 0;border-top:1px solid var(--line)}
+.sec .wrap{display:grid;gap:18px}
+.sec h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.sec p{max-width:70ch}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">SokratikYZ Akademik<b>?</b></a>
+  <nav class="site" aria-label="Sayfalar"><a href="index.html" class="cur">Ana sayfa</a><a href="lisans.html">Lisans</a><span class="soon">Araştırma · yakında</span></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="mark" aria-hidden="true">?</div>
+  <div class="in">
+    <p class="kicker">Üniversite için Sokratik yapay zekâ</p>
+    <h1>Yapay zekâ yazabiliyor. <em>Düşünmek kimin işi?</em></h1>
+    <p class="lede">Üniversitede asıl soru "ödevi kim yaptı?" değil; "bu fikir kimin, bu iddia neye dayanıyor, bunu savunabilir miyim?" sorusudur. Bu sitede yapay zekâyı cevap veren bir araç yerine, soru soran bir çalışma ve araştırma ortağı olarak kullanmayı anlatıyoruz.</p>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Kimin için?</h2>
+  <div class="pages">
+    <a class="pg" href="lisans.html"><small>Hazır</small><h3>Lisans</h3><p>Ders çalışırken, kod yazarken, rapor hazırlarken yapay zekâyı seni sorgulayan bir çalışma arkadaşına çevir.</p><ul><li>6 sahne, her birinde kopyalanabilir istem</li><li>Uydurma kaynak, onaylayan yapay zekâ, ders kuralları</li><li>Kendi çalışma ilkelerini yaz</li></ul><span class="go">Lisans sayfasını aç</span></a>
+    <div class="pg off"><small>Hazırlanıyor</small><h3>Araştırma</h3><p>Lisansüstü öğrenciler ve araştırmacılar için: araştırma sorusunu daraltma, literatürü sorgulama, yöntem ve tehdit analizi.</p><ul><li>Göndermeden önce hakem provası</li><li>Tez savunması provası</li></ul><span class="wait">Yakında</span></div>
+    <div class="pg off"><small>Hazırlanıyor</small><h3>Danışmanlar</h3><p>Öğretim üyeleri için: danışman toplantısında Sokratik sorgulama ve derslerde yapay zekâ kullanımını yönlendirme.</p><ul><li>Sohbet dökümüyle değerlendirme</li><li>Kullanım beyanı örnekleri</li></ul><span class="wait">Yakında</span></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Yöntem aynı, sorular daha zor</h2>
+  <p>Sokratik sorgulamanın beş hamlesi burada da geçerli. Yöntemin kendisini ve yapay zekâyı soru soran bir makineye çevirmenin temelini, ortaokul ve lise öğrencileri için hazırladığımız <a href="https://drblockfounder.github.io/SokratikYZ/">Soru Soran Makine</a> sitesinde adım adım anlattık. Bu site oradan devam eder.</p>
+  <div class="moves">
+    <div><i>1</i><b>Netleştir</b>Tam olarak neyi kastediyorum?</div>
+    <div><i>2</i><b>Varsayımı sorgula</b>Neyi doğru kabul ettim?</div>
+    <div><i>3</i><b>Kanıt iste</b>Bunu nereden biliyorum?</div>
+    <div><i>4</i><b>Başka açıdan bak</b>Karşı çıkan ne derdi?</div>
+    <div><i>5</i><b>Sonucu sına</b>Doğruysa başka ne olmalı?</div>
+  </div>
+</div></section>
+
+<footer class="end"><div class="wrap">
+  <p class="by">Hazırlayan: Doç. Dr. Enis Karaarslan · <a href="https://www.linkedin.com/company/105439828/">MSKÜ DTCS Lab</a>. Öneri ve katkılarınız için lab sayfasından bize ulaşabilirsiniz.</p>
+</div></footer>
+<link rel="stylesheet" href="mobile.css">
+</body>
+</html>

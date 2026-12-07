@@ -1,0 +1,108 @@
+/* Telefon düzeni: üç sayfa için ortak. Diğer stillerden sonra yüklenir. */
+@media (max-width:700px){
+  body{font-size:1.02rem}
+  .wrap,.doc{padding-left:16px;padding-right:16px}
+  input,select,textarea{font-size:16px!important}
+
+  /* Üst menü: iki ince satır, bölüm bağlantıları yana kayar */
+  .top .wrap{gap:6px 8px;padding-top:7px;padding-bottom:7px}
+  .brand{font-size:.92rem}
+  .top nav.site{gap:3px}
+  .top nav.site a{font-size:.78rem;padding:3px 9px}
+  .top nav:not(.site){flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;margin:0 -16px;padding:0 16px;width:calc(100% + 32px)}
+  .top nav:not(.site)::-webkit-scrollbar{display:none}
+  .top nav:not(.site) a{white-space:nowrap;flex:none;font-size:.82rem;padding:5px 10px;border-color:var(--line)}
+  .top nav:not(.site) a.cur{background:var(--q);border-color:var(--q);color:#101B33}
+
+  /* Giriş */
+  .hero{padding:26px 0 26px}
+  .hero .mark{font-size:13rem;top:-34px;right:-14px;opacity:.2}
+  .hero .in{gap:14px}
+  h1{font-size:clamp(2.1rem,10.5vw,2.9rem)}
+  .lede{font-size:1.06rem}
+  .who{gap:6px;font-size:.84rem}
+
+  /* Bölümler */
+  .ch{padding:30px 0;scroll-margin-top:84px}
+  .ch>.wrap,.ch .wrap{gap:18px}
+  .txt{gap:12px}
+  h2{font-size:1.65rem}
+  .stage{padding:14px;border-radius:16px;gap:12px}
+  .cap{font-size:.96rem;min-height:0}
+  .scene{min-height:0}
+
+  /* Geri / İleri: başparmakla basılacak genişlikte */
+  .stage[data-stage] .ctl,.stage[data-i] .ctl{display:grid;grid-template-columns:1fr 1.6fr;gap:8px}
+  .stage[data-stage] .ctl button,.stage[data-i] .ctl button{padding:13px 10px;font-size:1.02rem}
+  .stage .ctl .count{display:none}
+  .stage .ctl .dots{grid-column:1/-1;order:-1;justify-content:center;margin:0}
+  .pill,.lvl button{padding:10px 18px}
+
+  /* Ders 1 · sahne 1: konuşma alt alta, sohbet gibi */
+  .agora{grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+  .agora .col{display:contents}
+  .agora .fig{order:0;font-size:.82rem}.agora .fig svg{width:62px}
+  .agora .bub{grid-column:1/-1}
+  .agora .col:first-child .bub{margin-right:12%}
+  .agora .col:first-child .bub:not([data-s]){order:1}
+  .agora .col:nth-child(2) .bub{order:2;margin-left:12%}
+  .agora .col:first-child .bub[data-s]{order:3}
+  .agora .aha{order:4}
+
+  /* sahne 2: iki yol alt alta */
+  .roads{grid-template-columns:minmax(0,1fr)}
+  .road{padding:10px}
+  .road .card{font-size:.95rem}
+
+  /* sahne 3: hamle düğmelerinde yalnızca numara */
+  .stops button{font-size:0;padding:10px 0}
+  .stops button span{font-size:1.35rem}
+  .stops button.on{transform:translateY(-4px)}
+  .gi{grid-template-columns:minmax(0,1fr)}
+  .gi .bt{display:grid;grid-template-columns:1fr 1fr}
+  .gi button{padding:10px;font-size:.98rem}
+  .game{padding:16px}
+
+  /* sahne 4: görsel üstte, sohbet altında ve kısa */
+  .talk{grid-template-columns:minmax(0,1fr)}
+  .talk .viz{order:-1;min-height:190px;padding:12px}
+  .talk .chat{max-height:215px;min-height:215px}
+  .msg{font-size:.95rem}
+  .lvl{display:grid!important;grid-template-columns:1fr 1fr}
+  .lvl button{padding:10px 8px;font-size:.92rem}
+
+  /* sahne 5 */
+  .form{grid-template-columns:minmax(0,1fr)}
+  #prompt{min-height:260px}
+  .copy,#copyCard{width:100%;padding:13px}
+  .quick button{padding:12px}
+
+  /* sahne 6 */
+  .ladder{min-height:0}
+  .rules,.card3{grid-template-columns:minmax(0,1fr)}
+
+  /* Ders 2 */
+  .lvlbar .pill{flex:1}
+  .lvlbar span{width:100%}
+  .mock .body{padding:11px}
+  .qa{min-height:9.5em}
+  .show{width:100%;padding:11px}
+  .direct,.card{padding:16px}
+
+  /* Eğitici rehberi: tablolar kart olur */
+  .doc{gap:30px}
+  .doc h2{font-size:1.5rem;padding-top:20px}
+  .toc{display:grid!important;grid-template-columns:1fr 1fr;gap:6px}
+  .toc .pill{padding:9px 6px;font-size:.88rem;text-align:center;text-decoration:none}
+  .grid2{grid-template-columns:minmax(0,1fr)}
+  .tw{background:none;border:0;overflow:visible}
+  .tw table{min-width:0;display:block;font-size:.97rem}
+  .tw tbody{display:grid;gap:10px}
+  .tw tr{display:block;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+  .tw tr:first-child{display:none}
+  .tw td{display:block;padding:5px 0;border:0;white-space:normal}
+  .tw td:first-child{font:800 1.12rem var(--disp)}
+  .tw td[data-l]::before{content:attr(data-l);display:block;font:700 .74rem var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+  .tw td:first-child::before{display:none}
+  .warn{padding:16px}
+}
